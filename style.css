@@ -1,0 +1,27 @@
+body{
+   background-color: antiquewhite;
+}
+
+#product-list{
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 10px;
+   margin-bottom: 20px;
+   
+}
+.page-button{
+   margin: 0 5px;
+   padding: 5px 10px;
+   border: none;
+   background-color: rgb(171, 117, 52);
+   color: white;
+   cursor: pointer;
+   border-radius: 3px;
+   
+}
+.page-button:hover{
+   backdrop-filter: blur(120px);
+   background-color: rgba(171, 117, 52, 0.48);
+   border-radius: 3px;
+   transition: all;
+}
